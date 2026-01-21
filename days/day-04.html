@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 04 Overview - Introduction to Cryptography</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="site-wrapper">
+        <header class="navbar">
+            <div class="navbar-content">
+                <a href="../index.html" class="navbar-brand">
+                    <span class="brand-text">IntroToCrypto</span>
+                </a>
+                <nav class="navbar-nav">
+                    <a href="../index.html" class="nav-link">Home</a>
+                    <a href="../resources/glossary.html" class="nav-link">Glossary</a>
+                    <a href="../resources/websites.html" class="nav-link">Resources</a>
+                </nav>
+            </div>
+        </header>
+
+        <div class="container">
+            <aside class="sidebar">
+                <nav class="toc-nav">
+                    <h3>Course Modules</h3>
+                    <ul>
+                        <li><a href="../days/day-01.html">Day 01</a></li>
+<li><a href="../days/day-02.html">Day 02</a></li>
+<li><a href="../days/day-03.html">Day 03</a></li>
+<li><a href="../days/day-04.html" class="active">Day 04</a></li>
+<li><a href="../days/day-05.html">Day 05</a></li>
+<li><a href="../days/day-06.html">Day 06</a></li>
+<li><a href="../days/day-07.html">Day 07</a></li>
+<li><a href="../days/day-08.html">Day 08</a></li>
+<li><a href="../days/day-09.html">Day 09</a></li>
+<li><a href="../days/day-10.html">Day 10</a></li>
+<li><a href="../days/day-11.html">Day 11</a></li>
+<li><a href="../days/day-12.html">Day 12</a></li>
+<li><a href="../days/day-13.html">Day 13</a></li>
+                    </ul>
+                </nav>
+            </aside>
+            
+            <main class="main-content">
+                <article class="card">
+                    <div class="card-body">
+                        <header class="page-header"><h1>Day 04 Overview</h1></header>
+<p>Day 04</p>
+<h1 id="breaking-substitution-ciphers-frequency-analysis">Breaking Substitution Ciphers &amp; Frequency Analysis</h1>
+<p><strong>Big question:</strong> How can patterns in language help an attacker recover a secret message—even without the key?</p>
+<p>**<a href="day-04.html" title="Day 04 – Lesson"> Day 04 – Lesson </a> **</p>
+<h2 id="goals-for-today">Goals for today</h2>
+<ul>
+<li>Understand why substitution ciphers leak information</li>
+<li>Recognize letter frequency and word patterns in English</li>
+<li>Use frequency analysis as a code-breaking strategy</li>
+<li>See why Caesar and simple substitution always fail</li>
+</ul>
+<h2 id="what-well-do">What we’ll do</h2>
+<ol>
+<li>Short reading check: <a href="#" title="Day 04 Reading Quiz: Frequency Analysis (pp. 26–36)">Day 04 Reading Quiz: Frequency Analysis (pp. 26–36)</a></li>
+<li>Mini-lesson: patterns in language &amp; frequency</li>
+<li>Practice decoding a sample together</li>
+<li>Begin <a href="#" title="Lab 04: Breaking Substitution Ciphers">Lab 04: Breaking Substitution Ciphers</a></li>
+</ol>
+<h2 id="vocabulary">Vocabulary</h2>
+<ul>
+<li>substitution cipher</li>
+<li>cryptanalysis</li>
+<li>frequency analysis</li>
+<li>pattern</li>
+<li>hypothesis</li>
+</ul>
+<h2 id="homework">Homework</h2>
+<p><strong>The Code Book</strong><br />
+Chapter 4 — <em>“The Vigenère Cipher”</em><br />
+<strong>Read:</strong> pp. <strong>55–63</strong><br />
+Stop before the first full worked encryption example.</p>
+<hr class="section-divider">
+<h2>Activity & Lesson</h2>
+<p>Day 04 · Lesson</p>
+<h1 id="frequency-analysis">Frequency Analysis</h1>
+<p>Big question: Why do substitution ciphers leak information even when the key is secret?</p>
+<h2 id="the-key-idea">The key idea</h2>
+<p>A substitution cipher changes letters, but it usually <strong>does not change patterns</strong>. If a letter appears often in the plaintext, some letter will appear often in the ciphertext. That pattern leak is what attackers exploit.</p>
+<h2 id="video">Video</h2>
+<p>[MISSING RESOURCE: Open full page]</p>
+
+                <div class="simulation-embed">
+                    <iframe src="https://drive.google.com/file/d/17hglzYd1ag_peNZc27piAkb_RPGvinF-/preview" title="Day 04 Slides" allowfullscreen></iframe>
+                    <p class="caption"><a href="https://drive.google.com/file/d/17hglzYd1ag_peNZc27piAkb_RPGvinF-/preview" target="_blank">Open in new tab ↗</a></p>
+                </div>
+                
+<p>If the embed is blocked or shows a permission screen, open the full page with the button above.</p>
+<h2 id="interactive-simulation">Interactive simulation</h2>
+<p><a href="https://vladimirlopez.github.io/frequency-analysis-simulation/" class="btn-simulation" target="_blank"> Open simulation full page </a></p>
+<p>Use the sim to see how frequency becomes more reliable as ciphertext gets longer.</p>
+<p>If the embed is blocked, use the button above.</p>
+<h2 id="cryptanalysis-hints">Cryptanalysis hints</h2>
+<ol>
+<li><strong>Look for repeated letter pairs</strong> — often: <strong>SS, EE, TT, FF, LL, MM, OO</strong>.</li>
+<li><strong>Find single-letter words</strong> — must be <strong>a</strong> or <strong>I</strong>.</li>
+<li><strong>Start with two- and three-letter words</strong> — you can test guesses quickly.</li>
+<li><strong>Use context</strong> — some messages won’t match “normal English” perfectly.</li>
+</ol>
+<h2 id="english-letter-frequency-reference">English letter frequency (reference)</h2>
+<p>Use this to guide your first guesses. Don’t “lock in” early—test and revise.</p>
+<table>
+<thead>
+<tr>
+<th>Letter</th>
+<th>Freq (%)</th>
+<th>Letter</th>
+<th>Freq (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E</td>
+<td>12.70</td>
+<td>M</td>
+<td>2.41</td>
+</tr>
+<tr>
+<td>T</td>
+<td>9.06</td>
+<td>W</td>
+<td>2.36</td>
+</tr>
+<tr>
+<td>A</td>
+<td>8.17</td>
+<td>F</td>
+<td>2.23</td>
+</tr>
+<tr>
+<td>O</td>
+<td>7.51</td>
+<td>G</td>
+<td>2.02</td>
+</tr>
+<tr>
+<td>I</td>
+<td>6.97</td>
+<td>Y</td>
+<td>1.97</td>
+</tr>
+<tr>
+<td>N</td>
+<td>6.75</td>
+<td>P</td>
+<td>1.93</td>
+</tr>
+<tr>
+<td>S</td>
+<td>6.33</td>
+<td>B</td>
+<td>1.49</td>
+</tr>
+<tr>
+<td>H</td>
+<td>6.09</td>
+<td>V</td>
+<td>0.98</td>
+</tr>
+<tr>
+<td>R</td>
+<td>5.99</td>
+<td>K</td>
+<td>0.77</td>
+</tr>
+<tr>
+<td>D</td>
+<td>4.25</td>
+<td>J</td>
+<td>0.15</td>
+</tr>
+<tr>
+<td>L</td>
+<td>4.03</td>
+<td>X</td>
+<td>0.15</td>
+</tr>
+<tr>
+<td>C</td>
+<td>2.78</td>
+<td>Q</td>
+<td>0.10</td>
+</tr>
+<tr>
+<td>U</td>
+<td>2.76</td>
+<td>Z</td>
+<td>0.07</td>
+</tr>
+</tbody>
+</table>
+<p>Most common doubles</p>
+<p>SS, EE, TT, FF, LL, MM, OO</p>
+<p>Most common two-letter words</p>
+<p>OF, TO, IN, IT, IS, BE, AS, AT, SO, WE, HE</p>
+<p>Reminder: frequency gives you good starting guesses, not guaranteed answers.</p>
+<h2 id="todays-focus">Today’s focus</h2>
+<ul>
+<li>Patterns survive substitution</li>
+<li>Guess → test → revise</li>
+<li>Short words are high value</li>
+</ul>
+<h2 id="quick-check">Quick check</h2>
+<p>If the most common ciphertext letter is <strong>X</strong> , what plaintext letter is a good first guess? </p>
+<p>(Common first guess: E)</p>
+<h2 id="next-step">Next step</h2>
+<p>Apply this method in <strong>Lab 04</strong>. Your grade is based on evidence of reasoning and revision.</p>
+<h2 id="looking-ahead">Looking ahead</h2>
+<p>Tomorrow: how do we hide frequency so this attack stops working? (Vigenère)</p>
+                    </div>
+                </article>
+                
+                <nav class="page-nav">
+                    <a href="day-03.html" class="btn btn-outline">← Day 03</a>
+<a href="day-05.html" class="btn btn-primary">Day 05 →</a>
+                </nav>
+            </main>
+        </div>
+        
+        <footer class="footer">
+            <p>Introduction to Cryptography | The Thinking Experiment</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 07 Overview - Introduction to Cryptography</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="site-wrapper">
+        <header class="navbar">
+            <div class="navbar-content">
+                <a href="../index.html" class="navbar-brand">
+                    <span class="brand-text">IntroToCrypto</span>
+                </a>
+                <nav class="navbar-nav">
+                    <a href="../index.html" class="nav-link">Home</a>
+                    <a href="../resources/glossary.html" class="nav-link">Glossary</a>
+                    <a href="../resources/websites.html" class="nav-link">Resources</a>
+                </nav>
+            </div>
+        </header>
+
+        <div class="container">
+            <aside class="sidebar">
+                <nav class="toc-nav">
+                    <h3>Course Modules</h3>
+                    <ul>
+                        <li><a href="../days/day-01.html">Day 01</a></li>
+<li><a href="../days/day-02.html">Day 02</a></li>
+<li><a href="../days/day-03.html">Day 03</a></li>
+<li><a href="../days/day-04.html">Day 04</a></li>
+<li><a href="../days/day-05.html">Day 05</a></li>
+<li><a href="../days/day-06.html">Day 06</a></li>
+<li><a href="../days/day-07.html" class="active">Day 07</a></li>
+<li><a href="../days/day-08.html">Day 08</a></li>
+<li><a href="../days/day-09.html">Day 09</a></li>
+<li><a href="../days/day-10.html">Day 10</a></li>
+<li><a href="../days/day-11.html">Day 11</a></li>
+<li><a href="../days/day-12.html">Day 12</a></li>
+<li><a href="../days/day-13.html">Day 13</a></li>
+                    </ul>
+                </nav>
+            </aside>
+            
+            <main class="main-content">
+                <article class="card">
+                    <div class="card-body">
+                        <header class="page-header"><h1>Day 07 Overview</h1></header>
+<p>Day 07</p>
+<h1 id="build-use-pringles-enigma">Build &amp; Use: Pringles Enigma</h1>
+<p><strong>Big question:</strong> Why can a system be “strong” on paper but still fail in real use?</p>
+<h2 id="todays-plan">Today’s plan</h2>
+<ul>
+<li><strong>Build:</strong> assemble your Pringles Enigma (rotors + alignment + window).</li>
+<li><strong>Keying:</strong> set a <em>daily key</em> (rotor order + ring/window settings).</li>
+<li><strong>Operate:</strong> encrypt and decrypt messages with another team.</li>
+<li><strong>Stress test:</strong> identify where mistakes happen (human + procedure).</li>
+<li><strong>Debrief:</strong> short reflection on failure modes and fixes.</li>
+</ul>
+<h2 id="what-to-submit">What to submit</h2>
+<ul>
+<li><strong>Enigma Lab Report:</strong> one submission per person (link or upload).</li>
+<li><strong>Evidence:</strong> 1 photo of your finished device + 1 photo of a successful decrypt.</li>
+<li><strong>Also today:</strong> <em>Day 06 Quiz</em> (you missed it last class).</li>
+</ul>
+<h2 id="materials-checklist">Materials checklist</h2>
+<ul>
+<li>Pringles can(s) + paper rotor strips</li>
+<li>Scissors, tape, glue (or glue sticks)</li>
+<li>Brads / fasteners (or paper clips) for rotors</li>
+<li>Markers or pens</li>
+</ul>
+<h2 id="quick-links">Quick links</h2>
+<p><a href="day-07.html" title="Day 07 - Lesson"><strong>Open Lesson</strong></a></p>
+<p>Key ideas + operating rules</p>
+<p><a href="#" title="Lab 07: Building Enigma"><strong>Open Activity / Lab</strong></a></p>
+<p>Build + encrypt/decrypt challenge</p>
+<p><a href="#" title="Day 06 Reading Quiz — Enigma"><strong>Day 06 Quiz</strong></a></p>
+<p>Take this today (make-up)</p>
+<hr class="section-divider">
+<h2>Activity & Lesson</h2>
+<p>Day 07 · Lesson</p>
+<h1 id="build-use-pringles-enigma">Build &amp; Use: Pringles Enigma</h1>
+<p><strong>Big question:</strong> Why can a system be “strong” on paper but still fail in real use?</p>
+<h2 id="key-ideas">Key ideas</h2>
+<ul>
+<li><strong>Enigma is a system:</strong> hardware + keys + operator rules + habits.</li>
+<li><strong>Daily key has parts:</strong> rotor order + starting positions (+ any team plugboard rule, if used).</li>
+<li><strong>Stepping matters:</strong> the encryption changes after each letter.</li>
+<li><strong>Small mistakes break everything:</strong> one click off = total failure.</li>
+<li><strong>Security lives in procedure:</strong> how keys are shared + how messages are formatted.</li>
+</ul>
+<h2 id="operator-rules-today">Operator rules (today)</h2>
+<ol>
+<li><strong>Record the daily key</strong> on your team card (keep it private).</li>
+<li><strong>Before encrypting</strong> , confirm rotor order and starting positions match the key card.</li>
+<li><strong>Encrypt exactly</strong> : same spacing rules, same capitalization rules, same punctuation rules.</li>
+<li><strong>After encrypting</strong> , reset the machine to the start position before verifying a decrypt.</li>
+<li><strong>If you fail</strong> , debug systematically: rotor order → start position → alignment → stepping.</li>
+</ol>
+<h2 id="vocabulary-minimal">Vocabulary (minimal)</h2>
+<ul>
+<li><strong>Rotor order</strong> — which rotor goes in slot 1/2/3.</li>
+<li><strong>Start position</strong> — the letter showing in each window at the start.</li>
+<li><strong>Stepping</strong> — rotors advance as you type letters.</li>
+<li><strong>Operator error</strong> — human mistakes that defeat a strong cipher.</li>
+</ul>
+<h2 id="pringles-can-enigma-templates">Pringles Can Enigma Templates</h2>
+<div class="resource-replacement-box">
+<h3>Build Your Own Enigma</h3>
+<p>Since the original Google Drive template is unavailable, we recommend using this excellent external guide to build a similar paper-and-tube Enigma machine:</p>
+<p>
+    <a href="https://www.instructables.com/Pringles-Can-Enigma-Machine/" class="btn btn-primary" target="_blank">🔗 Open Pringles Can Enigma Instructions (Instructables) ↗</a>
+</p>
+</div>
+
+<h2 id="next">Next</h2>
+<p>Go to the <a href="#" title="Lab 07: Building Enigma">Lab 07: Building Enigma</a> page and complete the build + message exchange.</p>
+<h2 id="debug-checklist">Debug checklist</h2>
+<ul>
+<li>Rotor order matches key card</li>
+<li>Start positions match key card</li>
+<li>Rotors are aligned (no slip)</li>
+<li>Stepping is consistent each letter</li>
+<li>Same spacing/punctuation rules used</li>
+</ul>
+                    </div>
+                </article>
+                
+                <nav class="page-nav">
+                    <a href="day-06.html" class="btn btn-outline">← Day 06</a>
+<a href="day-08.html" class="btn btn-primary">Day 08 →</a>
+                </nav>
+            </main>
+        </div>
+        
+        <footer class="footer">
+            <p>Introduction to Cryptography | The Thinking Experiment</p>
+        </footer>
+    </div>
+</body>
+</html>

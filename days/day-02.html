@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 02 Overview - Introduction to Cryptography</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="site-wrapper">
+        <header class="navbar">
+            <div class="navbar-content">
+                <a href="../index.html" class="navbar-brand">
+                    <span class="brand-text">IntroToCrypto</span>
+                </a>
+                <nav class="navbar-nav">
+                    <a href="../index.html" class="nav-link">Home</a>
+                    <a href="../resources/glossary.html" class="nav-link">Glossary</a>
+                    <a href="../resources/websites.html" class="nav-link">Resources</a>
+                </nav>
+            </div>
+        </header>
+
+        <div class="container">
+            <aside class="sidebar">
+                <nav class="toc-nav">
+                    <h3>Course Modules</h3>
+                    <ul>
+                        <li><a href="../days/day-01.html">Day 01</a></li>
+<li><a href="../days/day-02.html" class="active">Day 02</a></li>
+<li><a href="../days/day-03.html">Day 03</a></li>
+<li><a href="../days/day-04.html">Day 04</a></li>
+<li><a href="../days/day-05.html">Day 05</a></li>
+<li><a href="../days/day-06.html">Day 06</a></li>
+<li><a href="../days/day-07.html">Day 07</a></li>
+<li><a href="../days/day-08.html">Day 08</a></li>
+<li><a href="../days/day-09.html">Day 09</a></li>
+<li><a href="../days/day-10.html">Day 10</a></li>
+<li><a href="../days/day-11.html">Day 11</a></li>
+<li><a href="../days/day-12.html">Day 12</a></li>
+<li><a href="../days/day-13.html">Day 13</a></li>
+                    </ul>
+                </nav>
+            </aside>
+            
+            <main class="main-content">
+                <article class="card">
+                    <div class="card-body">
+                        <header class="page-header"><h1>Day 02 Overview</h1></header>
+<p>Day 02</p>
+<h1 id="transposition-ciphers-the-scytale">Transposition Ciphers &amp; the Scytale</h1>
+<p><strong>Big question:</strong> How can rearranging letters protect a message—and why does that protection fail?</p>
+<p><strong><a href="day-02.html" title="Day 02 – Lesson">Day 02 – Lesson</a></strong></p>
+<h2 id="goals-for-today">Goals for today</h2>
+<ul>
+<li>Understand <strong>transposition</strong> as a cipher strategy</li>
+<li>Use a <strong>scytale</strong> to encrypt and decrypt messages</li>
+<li>Recognize the role of the <strong>key</strong></li>
+<li>See why transposition ciphers are vulnerable</li>
+</ul>
+<h2 id="what-well-do">What we’ll do</h2>
+<ol>
+<li>Short reading quiz: <a href="#" title="Day 02 Reading Quiz: The Code Book (pp. 1–18)">Day 02 Reading Quiz: The Code Book (pp. 1–18)</a></li>
+<li>Mini-lesson: transposition &amp; the scytale</li>
+<li>Hands-on lab using PVC pipe scytales</li>
+<li>Brief introduction to the Caesar cipher</li>
+</ol>
+<h2 id="vocabulary">Vocabulary</h2>
+<ul>
+<li>transposition</li>
+<li>cipher</li>
+<li>key</li>
+<li>plaintext</li>
+<li>ciphertext</li>
+</ul>
+<h2 id="homework">Homework</h2>
+<p><strong>The Code Book</strong><br />
+Chapter 1 — “The Cipher of Mary Queen of Scots”<br />
+<strong>Recommended:</strong> pp. 18-25</p>
+<h2 id="interactive-scytale-simulation">Interactive Scytale Simulation</h2>
+<p><a href="https://vladimirlopez.github.io/scytale-simulation/" class="btn-simulation" target="_blank"> Open Full Screen ↗ </a></p>
+<hr class="section-divider">
+<h2>Activity & Lesson</h2>
+<p>Day 02 · Lesson</p>
+<h1 id="transposition-ciphers-the-scytale">Transposition Ciphers: The Scytale</h1>
+<p>Focus: transposition, the physical key, and why this cipher is easy to break once the method is known.</p>
+<h2 id="guided-lesson-nearpod">Guided Lesson (Nearpod)</h2>
+<p>Use in class</p>
+
+                <div class="simulation-embed">
+                    <iframe src="https://app.nearpod.com/?pin=DC392B2C9BADBC14E9E47C9F4F4EBAEA-1&he=true" title="Day 02 Nearpod" allowfullscreen></iframe>
+                    <p class="caption"><a href="https://app.nearpod.com/?pin=DC392B2C9BADBC14E9E47C9F4F4EBAEA-1&he=true" target="_blank">Open in new tab ↗</a></p>
+                </div>
+                
+<p>If the embedded view feels cramped, open Nearpod in a new tab from Nearpod itself.</p>
+<h2 id="how-the-scytale-works-quick">How the scytale works (quick)</h2>
+<ol>
+<li>Wrap paper around the rod</li>
+<li>Write along the rod</li>
+<li>Unwrap → scrambled text</li>
+<li>Same-diameter rod reveals it</li>
+</ol>
+<h2 id="what-to-notice">What to notice</h2>
+<ul>
+<li><strong>Transposition</strong> rearranges letters</li>
+<li>The <strong>key</strong> is the rod diameter</li>
+<li>Breakable by <strong>trial-and-error</strong></li>
+</ul>
+<h2 id="reading-for-next-class">Reading (for next class)</h2>
+<p><strong>The Code Book</strong><br />
+pp. <strong>18–25</strong></p>
+<h2 id="scytale-infographic">Scytale Infographic</h2>
+<div class="resource-replacement-box">
+<h3>How a Scytale Works</h3>
+<ol>
+    <li><strong>The Setup:</strong> A long strip of parchment is wrapped spirally around a cylinder (the Scytale).</li>
+    <li><strong>Encryption:</strong> The message is written lengthwise along the rod.</li>
+    <li><strong>Transport:</strong> The strip is unwound. The letters appear scrambled and meaningless.</li>
+    <li><strong>Decryption:</strong> The recipient wraps the strip around a rod of the <strong>exact same diameter</strong> to read the message.</li>
+</ol>
+</div>
+
+<p>Use this process as a reference during the PVC scytale lab.</p>
+<h2 id="scytale-simulation">Scytale Simulation</h2>
+<p><a href="https://vladimirlopez.github.io/scytale-simulation/" class="btn-simulation" target="_blank"> Open Full Page ↗ </a></p>
+<p>Use this after the physical activity to test different “keys” quickly.</p>
+                    </div>
+                </article>
+                
+                <nav class="page-nav">
+                    <a href="day-01.html" class="btn btn-outline">← Day 01</a>
+<a href="day-03.html" class="btn btn-primary">Day 03 →</a>
+                </nav>
+            </main>
+        </div>
+        
+        <footer class="footer">
+            <p>Introduction to Cryptography | The Thinking Experiment</p>
+        </footer>
+    </div>
+</body>
+</html>

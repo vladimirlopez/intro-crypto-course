@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 03 Overview - Introduction to Cryptography</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="site-wrapper">
+        <header class="navbar">
+            <div class="navbar-content">
+                <a href="../index.html" class="navbar-brand">
+                    <span class="brand-text">IntroToCrypto</span>
+                </a>
+                <nav class="navbar-nav">
+                    <a href="../index.html" class="nav-link">Home</a>
+                    <a href="../resources/glossary.html" class="nav-link">Glossary</a>
+                    <a href="../resources/websites.html" class="nav-link">Resources</a>
+                </nav>
+            </div>
+        </header>
+
+        <div class="container">
+            <aside class="sidebar">
+                <nav class="toc-nav">
+                    <h3>Course Modules</h3>
+                    <ul>
+                        <li><a href="../days/day-01.html">Day 01</a></li>
+<li><a href="../days/day-02.html">Day 02</a></li>
+<li><a href="../days/day-03.html" class="active">Day 03</a></li>
+<li><a href="../days/day-04.html">Day 04</a></li>
+<li><a href="../days/day-05.html">Day 05</a></li>
+<li><a href="../days/day-06.html">Day 06</a></li>
+<li><a href="../days/day-07.html">Day 07</a></li>
+<li><a href="../days/day-08.html">Day 08</a></li>
+<li><a href="../days/day-09.html">Day 09</a></li>
+<li><a href="../days/day-10.html">Day 10</a></li>
+<li><a href="../days/day-11.html">Day 11</a></li>
+<li><a href="../days/day-12.html">Day 12</a></li>
+<li><a href="../days/day-13.html">Day 13</a></li>
+                    </ul>
+                </nav>
+            </aside>
+            
+            <main class="main-content">
+                <article class="card">
+                    <div class="card-body">
+                        <header class="page-header"><h1>Day 03 Overview</h1></header>
+<p>Day 03 · Overview</p>
+<h1 id="substitution-ciphers-the-caesar-cipher">Substitution Ciphers: The Caesar Cipher</h1>
+<p>Today we move from rearranging letters to replacing them.</p>
+<h2 id="what-were-doing-today">What we’re doing today</h2>
+<ul>
+<li>Short reading quiz: <a href="#" title="Day 03 Reading Quiz: The Code Book (pp. 18–25)">Day 03 Reading Quiz: The Code Book (pp. 18–25)</a></li>
+<li>Introduction to substitution ciphers</li>
+<li>Encrypting messages with a Caesar wheel</li>
+<li>Breaking Caesar ciphers without the key</li>
+</ul>
+<h2 id="reading">Reading</h2>
+<p><strong>The Code Book</strong><br />
+pp. <strong>26-36</strong></p>
+<hr class="section-divider">
+<h2>Activity & Lesson</h2>
+<p>Day 03 · Lesson</p>
+<h1 id="the-caesar-cipher">The Caesar Cipher</h1>
+<p>A substitution cipher based on shifting the alphabet.</p>
+<h2 id="how-the-caesar-cipher-works">How the Caesar cipher works</h2>
+<ol>
+<li>Choose a shift (the key).</li>
+<li>Replace each letter with one further along the alphabet.</li>
+<li>Wrap around at the end of the alphabet.</li>
+</ol>
+<h2 id="infographic-caesar-shift">Infographic: Caesar shift</h2>
+<p>Visual reference</p>
+<p>Keep this open while you encrypt/decrypt with your Caesar wheel.</p>
+<p><img alt="Caesar cipher infographic" src="$IMS-CC-FILEBASE$/Uploaded%20Media/Caesar%20Infographic.png?canvas_download=1" /></p>
+<h2 id="interactive-simulation-caesar-wheel">Interactive simulation: Caesar Wheel</h2>
+<p><a href="https://vladimirlopez.github.io/caesar-wheel/" title="Optional: link to a frequency tool or practice ciphertext">Open in Full Page ↗</a></p>
+<p>Use this to encrypt/decrypt quickly, then record your work in the lab template.</p>
+<p><a href="https://vladimirlopez.github.io/caesar-wheel/" class="btn-simulation" target="_blank"> Open simulation in new tab </a></p>
+<h2 id="todays-focus">Today’s focus</h2>
+<ul>
+<li>Substitution vs transposition</li>
+<li>The idea of a key</li>
+<li>Breaking ciphers by trial</li>
+</ul>
+<h2 id="looking-ahead">Looking ahead</h2>
+<p>Tomorrow we learn how code-breakers defeat substitution ciphers efficiently.</p>
+<h2 id="quick-check">Quick check</h2>
+<p>If the key is <strong>3</strong> , decrypt: <strong>KHOOR</strong>. </p>
+<p>(Answer: HELLO)</p>
+<h2 id="why-it-feels-stronger-than-the-scytale">Why it feels stronger than the scytale</h2>
+<ul>
+<li>Letters themselves are hidden</li>
+<li>Text looks more random</li>
+<li>No physical device required</li>
+</ul>
+<h2 id="why-it-still-fails">Why it still fails</h2>
+<ul>
+<li>Only 25 possible keys</li>
+<li>Brute force always works</li>
+<li>Language patterns remain</li>
+</ul>
+                    </div>
+                </article>
+                
+                <nav class="page-nav">
+                    <a href="day-02.html" class="btn btn-outline">← Day 02</a>
+<a href="day-04.html" class="btn btn-primary">Day 04 →</a>
+                </nav>
+            </main>
+        </div>
+        
+        <footer class="footer">
+            <p>Introduction to Cryptography | The Thinking Experiment</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 10 Overview - Introduction to Cryptography</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="site-wrapper">
+        <header class="navbar">
+            <div class="navbar-content">
+                <a href="../index.html" class="navbar-brand">
+                    <span class="brand-text">IntroToCrypto</span>
+                </a>
+                <nav class="navbar-nav">
+                    <a href="../index.html" class="nav-link">Home</a>
+                    <a href="../resources/glossary.html" class="nav-link">Glossary</a>
+                    <a href="../resources/websites.html" class="nav-link">Resources</a>
+                </nav>
+            </div>
+        </header>
+
+        <div class="container">
+            <aside class="sidebar">
+                <nav class="toc-nav">
+                    <h3>Course Modules</h3>
+                    <ul>
+                        <li><a href="../days/day-01.html">Day 01</a></li>
+<li><a href="../days/day-02.html">Day 02</a></li>
+<li><a href="../days/day-03.html">Day 03</a></li>
+<li><a href="../days/day-04.html">Day 04</a></li>
+<li><a href="../days/day-05.html">Day 05</a></li>
+<li><a href="../days/day-06.html">Day 06</a></li>
+<li><a href="../days/day-07.html">Day 07</a></li>
+<li><a href="../days/day-08.html">Day 08</a></li>
+<li><a href="../days/day-09.html">Day 09</a></li>
+<li><a href="../days/day-10.html" class="active">Day 10</a></li>
+<li><a href="../days/day-11.html">Day 11</a></li>
+<li><a href="../days/day-12.html">Day 12</a></li>
+<li><a href="../days/day-13.html">Day 13</a></li>
+                    </ul>
+                </nav>
+            </aside>
+            
+            <main class="main-content">
+                <article class="card">
+                    <div class="card-body">
+                        <header class="page-header"><h1>Day 10 Overview</h1></header>
+<p>Day 10</p>
+<h1 id="public-key-cryptography-ii-the-hidden-history">Public-Key Cryptography II: The Hidden History</h1>
+<p>Big question: Why was public-key cryptography discovered twice — and why did “public” matter?</p>
+<h2 id="what-today-is-about">What today is about</h2>
+<p>Today is a <strong>history + synthesis</strong> day. You will learn the “invented twice” story (UK classified vs US published), then build a short summary of what the course has taught you so far: the problem cryptography solves, how methods evolved, why older methods break, and why public-key was a conceptual turning point.</p>
+<h2 id="targets-for-today">Targets for today</h2>
+<ul>
+<li>Explain the <strong>key distribution problem</strong> in plain language.</li>
+<li>Describe why public-key works using <strong>public vs private</strong> and the <strong>one-way idea</strong> (no equations).</li>
+<li>Summarize the course arc: <strong>problem → solutions → weaknesses → breakthrough</strong>.</li>
+<li>Connect forward: why quantum cryptography is a different kind of security claim.</li>
+</ul>
+<h2 id="what-you-will-submit-today">What you will submit today</h2>
+<p>A <strong>4-slide course summary</strong> : “How Humans Learned to Communicate Securely.” You will build it during class using the Activity page.</p>
+<h2 id="todays-flow">Today’s flow</h2>
+<ol>
+<li>Lesson (history + why it works)</li>
+<li>Nearpod narrative</li>
+<li>Course summary slides (independent work)</li>
+</ol>
+<h2 id="no-math-rule">No math rule</h2>
+<p>Today stays conceptual: explain with words, diagrams, and timelines — <strong>no equations</strong>.</p>
+<h2 id="looking-ahead">Looking ahead</h2>
+<p>Next: <strong>Quantum cryptography</strong> — security from physics (detecting eavesdroppers).</p>
+<hr class="section-divider">
+<h2>Activity & Lesson</h2>
+<p>Day 10 · Lesson</p>
+<h1 id="public-key-cryptography-a-historical-accident">Public-Key Cryptography: A Historical Accident</h1>
+<p>Big question: Why was public-key cryptography discovered twice — and kept secret once?</p>
+<h2 id="the-key-idea">The key idea</h2>
+<p>Public-key cryptography is possible because some processes are <strong>easy in one direction</strong> but extremely hard to reverse. That means you can publish a <strong>public lock</strong> that anyone can use, while keeping a <strong>private unlock</strong> method secret. Security comes from <strong>asymmetry</strong> , not from hiding the method.</p>
+<p>Think of a <strong>ratchet</strong> or a <strong>one-way valve</strong> : anyone can push it forward, but only someone with special access can undo it.</p>
+<h2 id="the-story-the-code-was-invented-twice">The story (the code was invented twice)</h2>
+<ul>
+<li><strong>The problem:</strong> symmetric encryption requires a shared secret first (the <strong>key distribution problem</strong>).</li>
+<li><strong>UK (GCHQ, 1969–1973):</strong> Ellis, Cocks, and Williamson developed the core ideas inside an intelligence agency — and classified them.</li>
+<li><strong>USA (mid/late 1970s):</strong> Diffie &amp; Hellman (key exchange), then RSA (Rivest, Shamir, Adleman) published similar ideas openly.</li>
+<li><strong>1997:</strong> The UK work was declassified, revealing the parallel discovery.</li>
+</ul>
+<p>Takeaway: the same idea can develop in different environments — <strong>open academia</strong> vs <strong>national security</strong> — with very different outcomes.</p>
+<h2 id="public-key-cryptography-two-discoveries">Public-Key Cryptography: Two Discoveries</h2>
+<p>Visual summary of the parallel US (public) and UK (classified) discoveries and why this idea changed digital security.</p>
+<p>[MISSING RESOURCE: Open full page]</p>
+<p>If Canvas blocks the image, use the button.</p>
+<p><img alt="Public-key cryptography invented twice: USA and UK" src="$IMS-CC-FILEBASE$/Uploaded%20Media/History%20of%20Public%20Key%20Infographic.png?canvas_download=1" /></p>
+<p>If the image does not load, open it directly from the module files.</p>
+<h2 id="nearpod-lesson">Nearpod lesson</h2>
+<p>[MISSING RESOURCE: Open full page]</p>
+<p>Use Nearpod for the guided narrative: the key distribution problem, dual discovery (GCHQ vs academia), and the one-way idea.</p>
+
+                <div class="simulation-embed">
+                    <iframe src="https://app.nearpod.com/?pin=9C8D3E31ED50A464AB30073C743A3428-1&he=true" title="Day 10 Nearpod" allowfullscreen></iframe>
+                    <p class="caption"><a href="https://app.nearpod.com/?pin=9C8D3E31ED50A464AB30073C743A3428-1&he=true" target="_blank">Open in new tab ↗</a></p>
+                </div>
+                
+<p>If the embed is blocked or shows a permission screen, use the button above.</p>
+<h2 id="vocabulary-minimal">Vocabulary (minimal)</h2>
+<ul>
+<li><strong>Key distribution problem</strong> — the challenge of sharing a secret key safely before communication.</li>
+<li><strong>Public key</strong> — information anyone can use to lock a message to you.</li>
+<li><strong>Private key</strong> — information only you keep to unlock the message.</li>
+<li><strong>Asymmetry</strong> — easy one way, hard to reverse.</li>
+</ul>
+<h2 id="todays-focus">Today’s focus</h2>
+<ul>
+<li>History: GCHQ vs academia</li>
+<li>Why it works: one-way + trapdoor idea</li>
+<li>Publication vs secrecy changes impact</li>
+</ul>
+<h2 id="quick-check">Quick check</h2>
+<p>If the <strong>public</strong> key is public, why isn’t the message automatically readable by everyone? </p>
+<p>Answer idea: public info lets you lock; only private info unlocks.</p>
+<h2 id="next-step">Next step</h2>
+<p>Go to <strong>Day 10 Activity: Course Summary Slides</strong>. Your grade is based on clear, accurate summaries and a coherent story of the course so far.</p>
+<h2 id="looking-ahead">Looking ahead</h2>
+<p>Tomorrow: <strong>Quantum cryptography</strong> — security from physics (and detecting eavesdroppers).</p>
+                    </div>
+                </article>
+                
+                <nav class="page-nav">
+                    <a href="day-09.html" class="btn btn-outline">← Day 09</a>
+<a href="day-11.html" class="btn btn-primary">Day 11 →</a>
+                </nav>
+            </main>
+        </div>
+        
+        <footer class="footer">
+            <p>Introduction to Cryptography | The Thinking Experiment</p>
+        </footer>
+    </div>
+</body>
+</html>

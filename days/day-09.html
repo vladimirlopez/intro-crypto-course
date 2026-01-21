@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 09 Overview - Introduction to Cryptography</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="site-wrapper">
+        <header class="navbar">
+            <div class="navbar-content">
+                <a href="../index.html" class="navbar-brand">
+                    <span class="brand-text">IntroToCrypto</span>
+                </a>
+                <nav class="navbar-nav">
+                    <a href="../index.html" class="nav-link">Home</a>
+                    <a href="../resources/glossary.html" class="nav-link">Glossary</a>
+                    <a href="../resources/websites.html" class="nav-link">Resources</a>
+                </nav>
+            </div>
+        </header>
+
+        <div class="container">
+            <aside class="sidebar">
+                <nav class="toc-nav">
+                    <h3>Course Modules</h3>
+                    <ul>
+                        <li><a href="../days/day-01.html">Day 01</a></li>
+<li><a href="../days/day-02.html">Day 02</a></li>
+<li><a href="../days/day-03.html">Day 03</a></li>
+<li><a href="../days/day-04.html">Day 04</a></li>
+<li><a href="../days/day-05.html">Day 05</a></li>
+<li><a href="../days/day-06.html">Day 06</a></li>
+<li><a href="../days/day-07.html">Day 07</a></li>
+<li><a href="../days/day-08.html">Day 08</a></li>
+<li><a href="../days/day-09.html" class="active">Day 09</a></li>
+<li><a href="../days/day-10.html">Day 10</a></li>
+<li><a href="../days/day-11.html">Day 11</a></li>
+<li><a href="../days/day-12.html">Day 12</a></li>
+<li><a href="../days/day-13.html">Day 13</a></li>
+                    </ul>
+                </nav>
+            </aside>
+            
+            <main class="main-content">
+                <article class="card">
+                    <div class="card-body">
+                        <header class="page-header"><h1>Day 09 Overview</h1></header>
+<p>Day 09</p>
+<h1 id="public-key-cryptography">Public-Key Cryptography</h1>
+<p><strong>Big question:</strong> How can two people communicate securely without ever sharing a secret first?</p>
+<h2 id="todays-plan">Today’s plan</h2>
+<ul>
+<li>Identify why classical ciphers fail at scale</li>
+<li>Introduce the key-distribution problem</li>
+<li>Learn the idea of public vs private keys</li>
+<li>Run a human-scale public-key simulation</li>
+</ul>
+<h2 id="what-to-submit">What to submit</h2>
+<ul>
+<li><strong>Submission:</strong> <a href="#" title="Lab 09">Lab 09 - Public Key</a></li>
+<li><strong>Due:</strong> End of class</li>
+</ul>
+<h2 id="quick-links">Quick links</h2>
+<p><a href="#" title="Day 9 Reading Quiz — Public-Key Cryptography (pp. 185–198)"><strong>Day 09 - Quiz</strong></a></p>
+<p><a href="day-09.html" title="Day 09 - Lesson"><strong>Day 09 - Lesson</strong></a></p>
+<p>Key ideas + discussion</p>
+<p><a href="#" title="Lab 09"><strong>Lab 09 - Public Key</strong></a></p>
+<p>Public-key simulation</p>
+<hr class="section-divider">
+<h2>Activity & Lesson</h2>
+<p>Day 09 · In-Class Lab</p>
+<h1 id="lab-public-key-cryptography">Lab — Public-Key Cryptography</h1>
+<p><strong>Goal:</strong> Experience how public-key cryptography solves the key-distribution problem.</p>
+<h2 id="nearpod"><strong>Nearpod</strong></h2>
+
+                <div class="simulation-embed">
+                    <iframe src="https://app.nearpod.com/?pin=8E47808335B9C8BA8CD858D01841F4EB-1&he=true" title="Day 09 Nearpod" allowfullscreen></iframe>
+                    <p class="caption"><a href="https://app.nearpod.com/?pin=8E47808335B9C8BA8CD858D01841F4EB-1&he=true" target="_blank">Open in new tab ↗</a></p>
+                </div>
+                
+<p>If the embed doesn’t load, open Nearpod in a new tab from the module.</p>
+<h2 id="why-this-matters"><strong>Why this matters</strong></h2>
+<p>All classical ciphers fail online because they require a shared secret. Public-key cryptography changes the rules by separating <strong>locking</strong> from <strong>unlocking</strong>.</p>
+<h2 id="what-you-will-do"><strong>What you will do</strong></h2>
+<ol>
+<li>Create a <strong>public rule</strong> anyone can use to lock a message.</li>
+<li>Create a <strong>private rule</strong> that only you can use to unlock it.</li>
+<li>Publish your public rule.</li>
+<li>Exchange encrypted messages with another group.</li>
+<li>Verify that only the owner can decrypt the message.</li>
+</ol>
+<h2 id="rules-constraints"><strong>Rules &amp; constraints</strong></h2>
+<ul>
+<li>Your <strong>public rule must be written clearly</strong>.</li>
+<li>Your <strong>private rule may not be shared</strong>.</li>
+<li>No verbal explanations once exchanges begin.</li>
+<li>If someone can decrypt without your private rule, the system failed.</li>
+</ul>
+<h2 id="lab-report"><strong>Lab report</strong></h2>
+<p>Complete the lab report using the template below.</p>
+<div class="resource-replacement-box">
+<h3>Lab Report: Public Key Cryptography</h3>
+
+**1. Objective:** Explain how Diffie-Hellman allows two parties to share a secret color (number) without an eavesdropper knowing it.
+
+**2. The Process:**
+*   **Private Colors:** Alice picks Red, Bob picks Blue.
+*   **Public Color:** Yellow.
+*   **Mix:** Alice mixes Red+Yellow (Orange). Bob mixes Blue+Yellow (Green).
+*   **Exchange:** Alice sends Orange to Bob. Bob sends Green to Alice.
+*   **Final Secret:** Alice adds Red to Green (Brown). Bob adds Blue to Orange (Brown).
+
+**3. Analysis:** Why can't Eve (the eavesdropper) reverse the mix?
+</div>
+
+<p>Submit the completed document in Canvas.</p>
+<h2 id="what-to-include"><strong>What to include</strong></h2>
+<ul>
+<li>Description of your <strong>public rule</strong></li>
+<li>Description of your <strong>private rule</strong></li>
+<li>Example encrypted message</li>
+<li>Reflection: What problem does this system solve?</li>
+</ul>
+                    </div>
+                </article>
+                
+                <nav class="page-nav">
+                    <a href="day-08.html" class="btn btn-outline">← Day 08</a>
+<a href="day-10.html" class="btn btn-primary">Day 10 →</a>
+                </nav>
+            </main>
+        </div>
+        
+        <footer class="footer">
+            <p>Introduction to Cryptography | The Thinking Experiment</p>
+        </footer>
+    </div>
+</body>
+</html>

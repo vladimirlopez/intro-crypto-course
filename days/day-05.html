@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 05 Overview - Introduction to Cryptography</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="site-wrapper">
+        <header class="navbar">
+            <div class="navbar-content">
+                <a href="../index.html" class="navbar-brand">
+                    <span class="brand-text">IntroToCrypto</span>
+                </a>
+                <nav class="navbar-nav">
+                    <a href="../index.html" class="nav-link">Home</a>
+                    <a href="../resources/glossary.html" class="nav-link">Glossary</a>
+                    <a href="../resources/websites.html" class="nav-link">Resources</a>
+                </nav>
+            </div>
+        </header>
+
+        <div class="container">
+            <aside class="sidebar">
+                <nav class="toc-nav">
+                    <h3>Course Modules</h3>
+                    <ul>
+                        <li><a href="../days/day-01.html">Day 01</a></li>
+<li><a href="../days/day-02.html">Day 02</a></li>
+<li><a href="../days/day-03.html">Day 03</a></li>
+<li><a href="../days/day-04.html">Day 04</a></li>
+<li><a href="../days/day-05.html" class="active">Day 05</a></li>
+<li><a href="../days/day-06.html">Day 06</a></li>
+<li><a href="../days/day-07.html">Day 07</a></li>
+<li><a href="../days/day-08.html">Day 08</a></li>
+<li><a href="../days/day-09.html">Day 09</a></li>
+<li><a href="../days/day-10.html">Day 10</a></li>
+<li><a href="../days/day-11.html">Day 11</a></li>
+<li><a href="../days/day-12.html">Day 12</a></li>
+<li><a href="../days/day-13.html">Day 13</a></li>
+                    </ul>
+                </nav>
+            </aside>
+            
+            <main class="main-content">
+                <article class="card">
+                    <div class="card-body">
+                        <header class="page-header"><h1>Day 05 Overview</h1></header>
+<p>Day 05</p>
+<h1 id="the-vigenere-cipher">The Vigenère Cipher</h1>
+<p><strong>Big question:</strong> How can switching alphabets hide letter frequency?</p>
+<h3 id="what-we-are-doing-today">What we are doing today</h3>
+<ul>
+<li><a href="#" title="Day 5 Reading Quiz — Vigenère Cipher">Day 5 Reading Quiz — Vigenère Cipher</a></li>
+<li>Reviewing why frequency analysis works</li>
+<li>Learning how the Vigenère cipher encrypts messages</li>
+<li>Using a keyword to switch substitution alphabets</li>
+<li>Encrypting messages by hand</li>
+<li><a href="#" title="Lab 05: Vigenere Cipher">Lab 05: Vigenere Cipher</a></li>
+</ul>
+<h3 id="key-ideas">Key ideas</h3>
+<ul>
+<li>Polyalphabetic encryption</li>
+<li>Keywords control substitution</li>
+<li>Same letter ≠ same encryption</li>
+<li>Frequency gets spread out</li>
+</ul>
+<h3 id="reading-for-next-class">Reading (for next class)</h3>
+<p><em>The Code Book</em> , pages <strong>95–127</strong></p>
+<hr class="section-divider">
+<h2>Activity & Lesson</h2>
+<p>Day 05 · Lesson</p>
+<h1 id="the-vigenere-cipher">The Vigenère Cipher</h1>
+<p>Big question: How can switching alphabets hide letter frequency?</p>
+<h2 id="the-key-idea">The key idea</h2>
+<p>The Vigenère cipher is a <strong>polyalphabetic</strong> substitution cipher. Instead of using one alphabet, it switches between many. A repeating <strong>keyword</strong> determines which alphabet is used for each letter.</p>
+<h2 id="nearpod">Nearpod</h2>
+<p>Follow the Nearpod to practice encrypting with a keyword and the Vigenère square.</p>
+
+                <div class="simulation-embed">
+                    <iframe src="https://app.nearpod.com/?pin=25BF738D2F4340833597AC39CBEC4371-1&he=true" title="Day 05 Nearpod" allowfullscreen></iframe>
+                    <p class="caption"><a href="https://app.nearpod.com/?pin=25BF738D2F4340833597AC39CBEC4371-1&he=true" target="_blank">Open in new tab ↗</a></p>
+                </div>
+                
+<h2 id="interactive-vigenere-simulation">Interactive Vigenère Simulation</h2>
+<p><a href="https://vladimirlopez.github.io/cryptography-simulations-hub/sims/vigenere/" class="btn-simulation" target="_blank"> Open full page </a></p>
+<p>Use the simulation to experiment with different keywords and messages. Notice how the ciphertext changes even when the plaintext repeats.</p>
+<h2 id="infographic">Infographic</h2>
+<p><img alt="Vigenere Infographic.png" src="$IMS-CC-FILEBASE$/Uploaded%20Media/Vigenere%20Infographic.png" /></p>
+<h2 id="todays-focus">Today’s focus</h2>
+<ul>
+<li>Keyword selects alphabet</li>
+<li>Same letter ≠ same encryption</li>
+<li>Frequency gets spread out</li>
+</ul>
+<h2 id="next-step">Next step</h2>
+<p>Apply this process carefully in <a href="#" title="Lab 05: Vigenere Cipher"><strong>Lab 05</strong></a>. Show your keyword alignment.</p>
+                    </div>
+                </article>
+                
+                <nav class="page-nav">
+                    <a href="day-04.html" class="btn btn-outline">← Day 04</a>
+<a href="day-06.html" class="btn btn-primary">Day 06 →</a>
+                </nav>
+            </main>
+        </div>
+        
+        <footer class="footer">
+            <p>Introduction to Cryptography | The Thinking Experiment</p>
+        </footer>
+    </div>
+</body>
+</html>

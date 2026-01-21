@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 12 Overview - Introduction to Cryptography</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="site-wrapper">
+        <header class="navbar">
+            <div class="navbar-content">
+                <a href="../index.html" class="navbar-brand">
+                    <span class="brand-text">IntroToCrypto</span>
+                </a>
+                <nav class="navbar-nav">
+                    <a href="../index.html" class="nav-link">Home</a>
+                    <a href="../resources/glossary.html" class="nav-link">Glossary</a>
+                    <a href="../resources/websites.html" class="nav-link">Resources</a>
+                </nav>
+            </div>
+        </header>
+
+        <div class="container">
+            <aside class="sidebar">
+                <nav class="toc-nav">
+                    <h3>Course Modules</h3>
+                    <ul>
+                        <li><a href="../days/day-01.html">Day 01</a></li>
+<li><a href="../days/day-02.html">Day 02</a></li>
+<li><a href="../days/day-03.html">Day 03</a></li>
+<li><a href="../days/day-04.html">Day 04</a></li>
+<li><a href="../days/day-05.html">Day 05</a></li>
+<li><a href="../days/day-06.html">Day 06</a></li>
+<li><a href="../days/day-07.html">Day 07</a></li>
+<li><a href="../days/day-08.html">Day 08</a></li>
+<li><a href="../days/day-09.html">Day 09</a></li>
+<li><a href="../days/day-10.html">Day 10</a></li>
+<li><a href="../days/day-11.html">Day 11</a></li>
+<li><a href="../days/day-12.html" class="active">Day 12</a></li>
+<li><a href="../days/day-13.html">Day 13</a></li>
+                    </ul>
+                </nav>
+            </aside>
+            
+            <main class="main-content">
+                <article class="card">
+                    <div class="card-body">
+                        <header class="page-header"><h1>Day 12 Overview</h1></header>
+<p>Day 12</p>
+<h1 id="quantum-cryptography"><strong>Quantum Cryptography</strong></h1>
+<p>Big question: What if security were guaranteed by the laws of physics instead of math?</p>
+<h2 id="what-this-day-is-about"><strong>What this day is about</strong></h2>
+<p>Up to now, cryptography in this course has relied on <strong>human limits</strong> and <strong>computational difficulty</strong>. Quantum cryptography takes a different approach: it uses the rules of quantum physics to detect eavesdropping and guarantee secure key sharing.</p>
+<h2 id="key-ideas-you-will-encounter"><strong>Key ideas you will encounter</strong></h2>
+<ul>
+<li>Quantum states cannot be copied perfectly (no-cloning)</li>
+<li>Measuring a quantum system disturbs it</li>
+<li>Security can come from <strong>detection</strong> , not secrecy</li>
+</ul>
+<h2 id="todays-flow"><strong>Today’s flow</strong></h2>
+<ol>
+<li><a href="day-12.html" title="Day 11 - Lesson">Day 12 - Lesson</a></li>
+<li><a href="#" title="Lab 12">Lab 12</a></li>
+</ol>
+<h2 id="connection-to-the-course"><strong>Connection to the course</strong></h2>
+<p>This day challenges the assumptions behind public‑key cryptography and sets the stage for modern and future approaches to secure communication.</p>
+<hr class="section-divider">
+<h2>Activity & Lesson</h2>
+<p>Day 12 · Lesson</p>
+<h1 id="quantum-cryptography">Quantum Cryptography</h1>
+<p>Big question: How can physics itself reveal an eavesdropper?</p>
+<h2 id="the-key-idea">The key idea</h2>
+<p>Classical cryptography usually relies on <strong>computational difficulty</strong> (it’s too hard or too slow to break). Quantum cryptography relies on a different guarantee: <strong>measurement changes the system</strong>.</p>
+<p>If an eavesdropper tries to read the quantum information, they leave evidence. Security comes from <strong>detection</strong> , not secrecy.</p>
+<h2 id="infographic-quantum-key-distribution">Infographic: Quantum key distribution</h2>
+<p>Visual reference</p>
+<p>Keep this open while we talk through how eavesdropping becomes detectable.</p>
+<p><img alt="Quantum cryptography infographic" src="$IMS-CC-FILEBASE$/Uploaded%20Media/Quantum%20Cryptografy%20Infographic.png?canvas_download=1" /></p>
+<h2 id="nearpod">Nearpod</h2>
+<p>[MISSING RESOURCE: Open full page]</p>
+<p>Use Nearpod for guided checks and the step-by-step story of quantum key distribution.</p>
+
+                <div class="simulation-embed">
+                    <iframe src="https://app.nearpod.com/?pin=DC55277A9AEBF176763411CEE0AC35EA-1&he=true" title="Day 12 Nearpod" allowfullscreen></iframe>
+                    <p class="caption"><a href="https://app.nearpod.com/?pin=DC55277A9AEBF176763411CEE0AC35EA-1&he=true" target="_blank">Open in new tab ↗</a></p>
+                </div>
+                
+<p>If the embed is blocked or shows a permission screen, open the full page with the button above.</p>
+<h2 id="concept-check">Concept check</h2>
+<p>In one sentence: why can’t an eavesdropper read the key without changing what the legitimate users observe?</p>
+<h2 id="todays-focus">Today’s focus</h2>
+<ul>
+<li>Measurement disturbs systems</li>
+<li>No perfect copying (no-cloning)</li>
+<li>Security through detection</li>
+</ul>
+<h2 id="next-step">Next step</h2>
+<p>After the lesson, proceed to <a href="#" title="Lab 12">Lab 12</a></p>
+<h2 id="looking-ahead">Looking ahead</h2>
+<p>Next: applying the protocol idea with a guided activity and interpreting what error rates mean.</p>
+                    </div>
+                </article>
+                
+                <nav class="page-nav">
+                    <a href="day-11.html" class="btn btn-outline">← Day 11</a>
+<a href="day-13.html" class="btn btn-primary">Day 13 →</a>
+                </nav>
+            </main>
+        </div>
+        
+        <footer class="footer">
+            <p>Introduction to Cryptography | The Thinking Experiment</p>
+        </footer>
+    </div>
+</body>
+</html>
